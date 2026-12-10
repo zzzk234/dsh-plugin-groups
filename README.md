@@ -39,3 +39,6 @@ DSH 不对外暴露「工具由哪个插件注册」的元数据，所以分组�
 ```
 
 或由 agent 调用 `plugin_manager` 的 `install_bundle`。
+## 许可
+
+- 协议：MIT
