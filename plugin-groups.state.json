@@ -1,0 +1,15 @@
+{
+  "defaultMode": "deny",
+  "plugins": {
+    "dsh-plugin-academic-paper": {
+      "mode": "scoped",
+      "workspaces": [
+        "9766c91c-b0c0-4fe5-83e2-be8858705853"
+      ],
+      "tools": [],
+      "prefixes": [
+        "plugin_academic_paper_"
+      ]
+    }
+  }
+}
