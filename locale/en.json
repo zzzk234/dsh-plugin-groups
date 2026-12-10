@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin groups",
+    "description": "Group plugins per DSH workspace: plugins stay loaded globally, only tool calls are isolated per workspace."
+  }
+}
