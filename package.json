@@ -1,5 +1,5 @@
 {
-  "name": "dsh-plugin-group classification",
+  "name": "dsh-plugin-group-classification",
   "version": "0.1.1",
   "private": true,
   "description": "Per-workspace plugin grouping: keep plugins loaded globally, gate which tools each DSH workspace may use.",
